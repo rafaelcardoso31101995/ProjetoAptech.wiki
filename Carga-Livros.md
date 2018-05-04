@@ -1,0 +1,7 @@
+INSERT INTO `biblioteca`.`livros` (`id`, `nome`, `editora`, `autor`, `genero`, `tempoMaxAluguel`, `qtdLivros`) VALUES ('1', 'Harry Potter e a Pedra Filosofal', 'rocco', 'J.K.Rowling', 'Aventura', '1 semana', '20');
+INSERT INTO `biblioteca`.`livros` (`id`, `nome`, `editora`, `autor`, `genero`, `tempoMaxAluguel`, `qtdLivros`) VALUES ('2', 'Harry Potter e a Câmara Secreta', 'rocco', 'J.K.Rowling', 'Aventura', '1 semana', '20');
+INSERT INTO `biblioteca`.`livros` (`id`, `nome`, `editora`, `autor`, `genero`, `tempoMaxAluguel`, `qtdLivros`) VALUES ('3', 'Harry Potter e o Prisioneiro de Azkaban', 'rocco', 'J.K.Rowling', 'Aventura', '1 semana', '20');
+INSERT INTO `biblioteca`.`livros` (`id`, `nome`, `editora`, `autor`, `genero`, `tempoMaxAluguel`, `qtdLivros`) VALUES ('4', 'Harry Potter e o Cálice de Fogo', 'rocco', 'J.K.Rowling', 'Aventura', '1 semana', '20');
+INSERT INTO `biblioteca`.`livros` (`id`, `nome`, `editora`, `autor`, `genero`, `tempoMaxAluguel`, `qtdLivros`) VALUES ('5', 'Harry Potter e a Ordem da Fênix', 'rocco', 'J.K.Rowling', 'Aventura', '1 semana', '20');
+INSERT INTO `biblioteca`.`livros` (`id`, `nome`, `editora`, `autor`, `genero`, `tempoMaxAluguel`, `qtdLivros`) VALUES ('6', 'Harry Potter e o Enigma do Príncipe', 'rocco', 'J.K.Rowling', 'Aventura', '1 semana', '20');
+INSERT INTO `biblioteca`.`livros` (`id`, `nome`, `editora`, `autor`, `genero`, `tempoMaxAluguel`, `qtdLivros`) VALUES ('7', 'Harry Potter e as Relíquias da Morte', 'rocco', 'J.K.Rowling', 'Aventura', '1 semana', '20');
